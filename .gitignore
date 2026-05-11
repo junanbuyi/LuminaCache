@@ -1,0 +1,64 @@
+# Build output
+build/
+bin/
+lib/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Visual Studio
+*.user
+*.suo
+*.ncb
+*.aps
+*.pdb
+*.idb
+*.obj
+*.pch
+*.res
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.rsp
+*.pgc
+*.pgd/
+*.meta/
+*.tlog/
+*.log/
+*.manifest
+*.lastbuildstate
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+Makefile
+
+# Docker
+.dockerignore
+
+# Logs
+logs/
+*.log
+
+# Data
+data/
+*.aof
+*.rdb
+nodes.conf
+
+# Test output
+test_results/
